@@ -1,0 +1,87 @@
+body{
+    margin:0;
+    padding:0;
+    font-size: 'Poppings', sans-serif;
+    background: linear-gradient(to bottom right, #74b9ff, #a29bfe);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.app{
+    text-align: center;
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(10px);
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.15);
+    transform: scale(0.9);
+    opacity: 0;
+    animation: fadeINApp 1.2s ease-out forwards;
+}
+
+/*seach bar animation*/
+.search{
+    display: flex;
+    justify-content: center;
+    margin-bottom: 20px;
+    opacity: 0;
+    transform: translateY(-200px);
+    animation: slideDown 1s ease-out forwards;
+    animation-delay: 0.5s;
+}
+
+.search input{
+    padding: 10px;
+    border: none;
+    border-radius: 20px 0 0 20px;
+    outline: none;
+    font-size: 16px;
+    width: 250px;
+}
+
+.search button{
+    padding: 10px 20px;
+    border: none;
+    border-radius: 0 20px 20px 0;
+    background: #0984e3;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition:0.3s ease;
+}
+
+.seach button:hover{
+    background-color: #74b9ff;
+}
+
+.Weather{
+    color:white;
+    opacity: 0;
+    animation: fadeUp 1.2s ease forwardsl;
+    animation-delay: 1.5s;
+}
+
+/*keyframes*/
+@keyframes fadeINApp{
+    to{
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+@keyframes slideDown{
+    to{
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+@keyframes fadeUp{
+    to{
+        opacity: 1;
+        transform: translateY(0)
+    }
+}
